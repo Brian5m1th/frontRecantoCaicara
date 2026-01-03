@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Nosotros",
+    "rooms": "Habitaciones",
+    "reservation": "Reservar",
+    "contact": "Contacto",
+    "login": "Entrar",
+    "myReservations": "Mis Reservas"
+  },
+  "hero": {
+    "badge": "Nota 9.8 en Booking • Ubicación Privilegiada",
+    "title": "Recanto Caiçara",
+    "subtitle": "Tu refugio tropical en Caraíva",
+    "location": "300m de la playa",
+    "pool": "Piscina Natural",
+    "discount": "Ahorra hasta 15% reservando directo",
+    "checkAvailability": "Ver Disponibilidad",
+    "viewRooms": "Ver Habitaciones",
+    "hasReservation": "¿Ya tienes reserva? Acceder al Portal"
+  },
+  "benefits": {
+    "discover": "Descubre",
+    "exclusiveTitle": "Ventajas Exclusivas",
+    "whyBook": "Por qué Reservar",
+    "directWithUs": "Directo Con Nosotros?",
+    "description": "Al reservar por nuestro sitio o WhatsApp, garantizas no solo el mejor precio, sino también beneficios exclusivos.",
+    "bestPrice": {
+      "title": "Mejor Precio Garantizado",
+      "description": "Ahorra hasta 15% comparado con otras plataformas."
+    },
+    "exclusiveBenefits": {
+      "title": "Ventajas Exclusivas",
+      "description": "Upgrades de habitación y regalos especiales solo reservando directo."
+    },
+    "directService": {
+      "title": "Atención Directa",
+      "description": "Habla directamente con nosotros vía WhatsApp para un servicio personalizado."
+    },
+    "learnMore": "Saber más",
+    "ota": {
+      "title": "Booking, Airbnb...",
+      "subtitle": "Plataformas de terceros",
+      "item1": "Precio con comisión incluida",
+      "item2": "Sin regalos ni upgrades",
+      "item3": "Atención genérica",
+      "item4": "Políticas rígidas"
+    },
+    "direct": {
+      "title": "Reserva Directa",
+      "subtitle": "Sitio o WhatsApp",
+      "item1": "Hasta 15% de descuento garantizado",
+      "item2": "Regalos y sorpresas especiales",
+      "item3": "Atención personalizada",
+      "item4": "Flexibilidad total"
+    },
+    "bestOption": "MEJOR OPCIÓN",
+    "stats": {
+      "savings": "Ahorro garantizado",
+      "rating": "Nota en Booking",
+      "guests": "Huéspedes felices"
+    }
+  },
+  "rooms": {
+    "title": "Nuestras Habitaciones",
+    "subtitle": "Confort y encanto en cada detalle",
+    "from": "Desde",
+    "perNight": "/noche",
+    "viewDetails": "Ver Detalles",
+    "book": "Reservar",
+    "amenities": {
+      "wifi": "Wi-Fi Gratis",
+      "ac": "Aire Acondicionado",
+      "minibar": "Minibar",
+      "tv": "Smart TV",
+      "pool": "Acceso a Piscina",
+      "breakfast": "Desayuno"
+    }
+  },
+  "about": {
+    "title": "Sobre Nosotros",
+    "subtitle": "Una historia de amor por Caraíva",
+    "description": "Ubicado en el corazón de Caraíva, Recanto Caiçara ofrece una experiencia única de hospedaje, combinando el encanto rústico del pueblo con todo el confort que mereces."
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "subtitle": "Estamos aquí para ayudar",
+    "address": "Dirección",
+    "phone": "Teléfono",
+    "email": "Correo",
+    "whatsapp": "WhatsApp",
+    "form": {
+      "name": "Nombre",
+      "email": "Correo",
+      "message": "Mensaje",
+      "send": "Enviar Mensaje"
+    }
+  },
+  "reservation": {
+    "title": "Simula tu Reserva",
+    "subtitle": "Encuentra la fecha perfecta para tu estadía",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "guests": "Huéspedes",
+    "adults": "Adultos",
+    "children": "Niños",
+    "search": "Buscar Disponibilidad",
+    "summary": "Resumen de Reserva",
+    "nights": "noches",
+    "total": "Total",
+    "continue": "Continuar al Pago"
+  },
+  "checkout": {
+    "title": "Finalizar Reserva",
+    "guestInfo": "Datos del Huésped",
+    "paymentInfo": "Datos de Pago",
+    "confirm": "Confirmar Reserva"
+  },
+  "auth": {
+    "login": "Entrar",
+    "register": "Crear Cuenta",
+    "email": "Correo",
+    "password": "Contraseña",
+    "confirmPassword": "Confirmar Contraseña",
+    "forgotPassword": "¿Olvidaste la contraseña?",
+    "noAccount": "¿No tienes cuenta?",
+    "hasAccount": "¿Ya tienes cuenta?",
+    "loginButton": "Entrar",
+    "registerButton": "Crear Cuenta"
+  },
+  "footer": {
+    "description": "Tu refugio tropical en Caraíva, Bahía. Una experiencia única de hospedaje junto al mar.",
+    "quickLinks": "Enlaces Rápidos",
+    "policies": "Políticas",
+    "privacyPolicy": "Política de Privacidad",
+    "terms": "Términos de Uso",
+    "lgpd": "LGPD",
+    "cancellation": "Política de Cancelación",
+    "followUs": "Síguenos",
+    "rights": "Todos los derechos reservados."
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Ocurrió un error",
+    "success": "¡Éxito!",
+    "back": "Volver",
+    "next": "Siguiente",
+    "save": "Guardar",
+    "cancel": "Cancelar"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "rooms": "Rooms",
+    "reservation": "Book Now",
+    "contact": "Contact",
+    "login": "Login",
+    "myReservations": "My Reservations"
+  },
+  "hero": {
+    "badge": "9.8 Rating on Booking • Prime Location",
+    "title": "Recanto Caiçara",
+    "subtitle": "Your tropical retreat in Caraíva",
+    "location": "300m from beach",
+    "pool": "Natural Pool",
+    "discount": "Save up to 15% booking direct",
+    "checkAvailability": "Check Availability",
+    "viewRooms": "View Rooms",
+    "hasReservation": "Already have a reservation? Access Portal"
+  },
+  "benefits": {
+    "discover": "Discover",
+    "exclusiveTitle": "Exclusive Benefits",
+    "whyBook": "Why Book",
+    "directWithUs": "Direct With Us?",
+    "description": "By booking through our website or WhatsApp, you get not only the best price, but also exclusive benefits.",
+    "bestPrice": {
+      "title": "Best Price Guaranteed",
+      "description": "Save up to 15% compared to other platforms."
+    },
+    "exclusiveBenefits": {
+      "title": "Exclusive Perks",
+      "description": "Room upgrades and special treats only when booking direct."
+    },
+    "directService": {
+      "title": "Direct Service",
+      "description": "Contact us directly via WhatsApp for personalized service."
+    },
+    "learnMore": "Learn more",
+    "ota": {
+      "title": "Booking, Airbnb...",
+      "subtitle": "Third-party platforms",
+      "item1": "Commission included in price",
+      "item2": "No perks or upgrades",
+      "item3": "Generic service",
+      "item4": "Rigid policies"
+    },
+    "direct": {
+      "title": "Direct Booking",
+      "subtitle": "Website or WhatsApp",
+      "item1": "Up to 15% discount guaranteed",
+      "item2": "Special treats and surprises",
+      "item3": "Personalized service",
+      "item4": "Total flexibility"
+    },
+    "bestOption": "BEST OPTION",
+    "stats": {
+      "savings": "Guaranteed savings",
+      "rating": "Booking rating",
+      "guests": "Happy guests"
+    }
+  },
+  "rooms": {
+    "title": "Our Rooms",
+    "subtitle": "Comfort and charm in every detail",
+    "from": "From",
+    "perNight": "/night",
+    "viewDetails": "View Details",
+    "book": "Book Now",
+    "amenities": {
+      "wifi": "Free Wi-Fi",
+      "ac": "Air Conditioning",
+      "minibar": "Minibar",
+      "tv": "Smart TV",
+      "pool": "Pool Access",
+      "breakfast": "Breakfast"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "A love story with Caraíva",
+    "description": "Located in the heart of Caraíva, Recanto Caiçara offers a unique lodging experience, combining the rustic charm of the village with all the comfort you deserve."
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "We're here to help",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send Message"
+    }
+  },
+  "reservation": {
+    "title": "Simulate Your Reservation",
+    "subtitle": "Find the perfect date for your stay",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "guests": "Guests",
+    "adults": "Adults",
+    "children": "Children",
+    "search": "Search Availability",
+    "summary": "Reservation Summary",
+    "nights": "nights",
+    "total": "Total",
+    "continue": "Continue to Payment"
+  },
+  "checkout": {
+    "title": "Complete Reservation",
+    "guestInfo": "Guest Information",
+    "paymentInfo": "Payment Information",
+    "confirm": "Confirm Reservation"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Create Account",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginButton": "Login",
+    "registerButton": "Create Account"
+  },
+  "footer": {
+    "description": "Your tropical retreat in Caraíva, Bahia. A unique beachside lodging experience.",
+    "quickLinks": "Quick Links",
+    "policies": "Policies",
+    "privacyPolicy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "lgpd": "LGPD",
+    "cancellation": "Cancellation Policy",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success!",
+    "back": "Back",
+    "next": "Next",
+    "save": "Save",
+    "cancel": "Cancel"
+  }
+}
